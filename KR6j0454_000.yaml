@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0454/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 烏芻澁明王儀軌梵字
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1226.xml
+    old_id: T21n1226
+hash: sha256:0cfee78b52e6964e4a4a143760ccbe7387ed48582e5aae9572df0abc54358dcb

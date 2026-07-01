@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6j0454/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 􅁥􅁥􅁥􅍋􅁥􅋀􅁥􅞣􅛔􅁥􅞤􅁥􅞣􅁥􅁥􅁥􅞣􅞣􅁥􅞣􅞻􅁥􅁥􅁒􅁒􅁥􅞽􅋎􅍋􅁥􅍉􅁥􅍋􅁤􅁥􅞣􅁥􅁥􅁥􅍉􅁥􅁥􅁥􅁥􅁥􅁥􅁥
+  hash: sha256:e0617cb0b920633c6c115fe0af4904dd6d867f965edfa7e82b83ea7a1cfebc54
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 烏芻澁明王儀軌梵字, id: KR6j0454_T_001-juan-start, juan_n: '001', jhead: 烏芻澁明王儀軌梵字}
+  - {type: 'cbeta:juan-end', offset: 47, content: 烏芻澁摩儀軌一卷, id: KR6j0454_T_001-juan-end, juan_n: '001', jhead: 烏芻澁摩儀軌一卷}
+metadata:
+  title: 烏芻澁明王儀軌梵字
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1226.xml
+    old_id: T21n1226
+hash: sha256:c989e7e6ccf6d96c00214297c326e167b4427d7b65aeeb6b97fab30c74f4ab9f
